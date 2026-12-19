@@ -3,6 +3,7 @@
 </div>
 
 <br/>
+
 # Trinidad Alvarado
 
 **Computer Science Student · USACH**
