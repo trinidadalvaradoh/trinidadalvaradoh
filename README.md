@@ -1,16 +1,22 @@
-## Hi there 👋
+# Trinidad Alvarado
 
-<!--
-**trinidadalvaradoh/trinidadalvaradoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Student · USACH**
 
-Here are some ideas to get you started:
+she/her · Chile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 01 / About me
+
+I'm a Computer Science student at Universidad de Santiago de Chile, interested in understanding how technology works, from digital circuits to intelligent systems.
+
+### 02 / Currently exploring
+
+- Python & C++
+- Digital Logic & Circuit Design
+- Artificial Intelligence
+- Data Science
+
+### 03 / Beyond code
+
+Passionate about women in STEM, gender equality in science and creating spaces where more women can participate in technology.
