@@ -1,10 +1,3 @@
-
-<div align="center">
-  <img src="banner-github.png" width="100%" alt="Trinidad Alvarado - Computer Science"/>
-</div>
-
-<br/>
-
 # Trinidad Alvarado
 
 **Computer Science Student · USACH**
